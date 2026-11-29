@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-11-29T14:42:24.071Z",
+  "updatedAt": "2026-11-29T23:27:50.891Z",
   "shorts": [
+    {
+      "id": "cNhjwqQFYo8",
+      "title": "Why Did Jazz Chisholm Sign Only a 1 year deal? #jazzchisholm #mlb #mlbshorts",
+      "url": "https://www.youtube.com/shorts/cNhjwqQFYo8",
+      "thumbnail": "https://i.ytimg.com/vi/cNhjwqQFYo8/hq2.jpg"
+    },
     {
       "id": "2AzrO-lRdVI",
       "title": "Choosing Players for my team to win the Word Series. #MLB #baseball #mlbshorts",
@@ -140,12 +146,6 @@
       "title": "Ranking the American League West logos by tier. #mlb #baseball #mlbcontent",
       "url": "https://www.youtube.com/shorts/onAsJy4EGzU",
       "thumbnail": "https://i.ytimg.com/vi/onAsJy4EGzU/hq2.jpg"
-    },
-    {
-      "id": "KcWtZzNZQ-A",
-      "title": "Will the Brewers go back to back? #brewers #worldseries #baseball",
-      "url": "https://www.youtube.com/shorts/KcWtZzNZQ-A",
-      "thumbnail": "https://i.ytimg.com/vi/KcWtZzNZQ-A/hq2.jpg"
     }
   ]
 }
