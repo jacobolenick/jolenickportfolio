@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-11-28T23:04:12.965Z",
+  "updatedAt": "2026-11-29T04:23:53.697Z",
   "shorts": [
+    {
+      "id": "2AzrO-lRdVI",
+      "title": "Choosing Players for my team to win the Word Series. #MLB #baseball #mlbshorts",
+      "url": "https://www.youtube.com/shorts/2AzrO-lRdVI",
+      "thumbnail": "https://i.ytimg.com/vi/2AzrO-lRdVI/hq2.jpg"
+    },
     {
       "id": "XJvf9XYhnKI",
       "title": "Ranking the National League East Logos of the MLB by Tier #MLB #baseball #mlbbshorts",
@@ -140,12 +146,6 @@
       "title": "Will the Brewers go back to back? #brewers #worldseries #baseball",
       "url": "https://www.youtube.com/shorts/KcWtZzNZQ-A",
       "thumbnail": "https://i.ytimg.com/vi/KcWtZzNZQ-A/hq2.jpg"
-    },
-    {
-      "id": "xlky9xcsYXs",
-      "title": "The Brewers are World Series Champions for the first time! #Brewers #worldseries #mlb",
-      "url": "https://www.youtube.com/shorts/xlky9xcsYXs",
-      "thumbnail": "https://i.ytimg.com/vi/xlky9xcsYXs/hq2.jpg"
     }
   ]
 }
