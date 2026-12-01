@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-11-30T17:40:21.999Z",
+  "updatedAt": "2026-12-01T08:02:45.118Z",
   "shorts": [
+    {
+      "id": "0CLN677zVMw",
+      "title": "Are the Cubs Having the Best Offseason in Baseball? #cubs #mlb #mlbshorts",
+      "url": "https://www.youtube.com/shorts/0CLN677zVMw",
+      "thumbnail": "https://i.ytimg.com/vi/0CLN677zVMw/hq2.jpg"
+    },
     {
       "id": "Xc8UlvpQEk0",
       "title": "The Padres Just Went Crazy and Signed Top Free Agents. #padres #mlb #mlbshorts",
@@ -140,12 +146,6 @@
       "title": "You can still watch baseball during the MLB lockout. #mlb #mlblockout #baseball",
       "url": "https://www.youtube.com/shorts/A_i5OxoRuaQ",
       "thumbnail": "https://i.ytimg.com/vi/A_i5OxoRuaQ/hq2.jpg"
-    },
-    {
-      "id": "sQ7HoVRUmbI",
-      "title": "Halloween Baseball Gloves. #Baseballdrip #Baseball #baseballplayer",
-      "url": "https://www.youtube.com/shorts/sQ7HoVRUmbI",
-      "thumbnail": "https://i.ytimg.com/vi/sQ7HoVRUmbI/hq2.jpg"
     }
   ]
 }
