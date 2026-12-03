@@ -1,8 +1,20 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-12-02T09:41:26.210Z",
+  "updatedAt": "2026-12-03T14:03:18.624Z",
   "shorts": [
+    {
+      "id": "5rlJa5HUrNE",
+      "title": "The MLB Owners Are Lying to Us. It's Never Been about Competitive Balance. It's About Money! #mlb",
+      "url": "https://www.youtube.com/shorts/5rlJa5HUrNE",
+      "thumbnail": "https://i.ytimg.com/vi/5rlJa5HUrNE/hq2.jpg"
+    },
+    {
+      "id": "aEyHRBCy6Mk",
+      "title": "What is an MLB Lockout? What does it mean? #mlb #mlbbshorts #mlblockout",
+      "url": "https://www.youtube.com/shorts/aEyHRBCy6Mk",
+      "thumbnail": "https://i.ytimg.com/vi/aEyHRBCy6Mk/hq2.jpg"
+    },
     {
       "id": "WisdwCeRT4o",
       "title": "The MLB Owners Officially Locked the Player Out. #mlblockout #MLB #mlbshorts",
@@ -134,18 +146,6 @@
       "title": "Here are the 2026 American League Silver Slugger Finalists for the MLB #MLB #Baseball #mlbcontent",
       "url": "https://www.youtube.com/shorts/GmqEIORmyBY",
       "thumbnail": "https://i.ytimg.com/vi/GmqEIORmyBY/hq2.jpg"
-    },
-    {
-      "id": "GZ922JgNkd4",
-      "title": "The MLB submits a salary cap proposal to the MLBPA #MLB #baseball #mlbcontent",
-      "url": "https://www.youtube.com/shorts/GZ922JgNkd4",
-      "thumbnail": "https://i.ytimg.com/vi/GZ922JgNkd4/hq2.jpg"
-    },
-    {
-      "id": "UQdlJCB594Y",
-      "title": "Here are the 2026 National League Gold Glove winners for the MLB #MLB #Baseball #mlbcontent",
-      "url": "https://www.youtube.com/shorts/UQdlJCB594Y",
-      "thumbnail": "https://i.ytimg.com/vi/UQdlJCB594Y/hq2.jpg"
     }
   ]
 }
