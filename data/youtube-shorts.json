@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-12-14T23:47:13.989Z",
+  "updatedAt": "2026-12-15T17:26:28.113Z",
   "shorts": [
+    {
+      "id": "54CTJ6aqty0",
+      "title": "46 Year Old Nolan Ryan Beat Up a Player 20 Years Younger #baseballhistory #mlb #mlbshorts",
+      "url": "https://www.youtube.com/shorts/54CTJ6aqty0",
+      "thumbnail": "https://i.ytimg.com/vi/54CTJ6aqty0/hq2.jpg"
+    },
     {
       "id": "ebwT-mq9GgE",
       "title": "Why Does Hal Steinbrenner Want a Salary Cap So Bad? #yankees #mlb #mlbshorts",
@@ -140,12 +146,6 @@
       "title": "Pete Crow-Armstrong wins MVP! The best player in baseball this season. #MLB #baseball #mvp",
       "url": "https://www.youtube.com/shorts/7UdjGXkagQM",
       "thumbnail": "https://i.ytimg.com/vi/7UdjGXkagQM/hq2.jpg"
-    },
-    {
-      "id": "CRFejXm_LMQ",
-      "title": "5 A's Players I Wish Never Left for Another Team #athletics #MLB #Baseball",
-      "url": "https://www.youtube.com/shorts/CRFejXm_LMQ",
-      "thumbnail": "https://i.ytimg.com/vi/CRFejXm_LMQ/hq2.jpg"
     }
   ]
 }
