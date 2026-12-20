@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-12-20T16:28:50.641Z",
+  "updatedAt": "2026-12-20T20:52:16.806Z",
   "shorts": [
+    {
+      "id": "ncACWyL36wI",
+      "title": "Rickey Henderson is the Greatest Leadoff Hitter the MLB Has Ever Seen #mlbshorts #rickeyhenderson",
+      "url": "https://www.youtube.com/shorts/ncACWyL36wI",
+      "thumbnail": "https://i.ytimg.com/vi/ncACWyL36wI/hq2.jpg"
+    },
     {
       "id": "Mn2ciUcDeiA",
       "title": "Mark McGwire Broke Roger Maris's Record, but Did It While Juiced Up. #mlbhistory #mlbshorts #mlb",
@@ -140,12 +146,6 @@
       "title": "Japanese Baseball Player are the Best in the World. It's Not Even Close. #baseball #mlb #MLBCreator",
       "url": "https://www.youtube.com/shorts/iSAsRw-fp-o",
       "thumbnail": "https://i.ytimg.com/vi/iSAsRw-fp-o/hq2.jpg"
-    },
-    {
-      "id": "aKxKF_rXci4",
-      "title": "Which player would you pick for your team, Barry Bonds or Ted Williams? #Baseball #mlb #MLBCreator",
-      "url": "https://www.youtube.com/shorts/aKxKF_rXci4",
-      "thumbnail": "https://i.ytimg.com/vi/aKxKF_rXci4/hq2.jpg"
     }
   ]
 }
