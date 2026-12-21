@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-12-20T20:52:16.806Z",
+  "updatedAt": "2026-12-21T02:57:52.108Z",
   "shorts": [
+    {
+      "id": "KCzdwnsJrqk",
+      "title": "How an MLB Beer Night Promotion Turned Into a Riot on the Field #mlbhistory #mlbshorts",
+      "url": "https://www.youtube.com/shorts/KCzdwnsJrqk",
+      "thumbnail": "https://i.ytimg.com/vi/KCzdwnsJrqk/hq2.jpg"
+    },
     {
       "id": "ncACWyL36wI",
       "title": "Rickey Henderson is the Greatest Leadoff Hitter the MLB Has Ever Seen #mlbshorts #rickeyhenderson",
@@ -140,12 +146,6 @@
       "title": "The MLB Owners Aren't Budging. They Expect a Lockout! #MLB #mlblockout #Baseball",
       "url": "https://www.youtube.com/shorts/8omQ1XvBlWY",
       "thumbnail": "https://i.ytimg.com/vi/8omQ1XvBlWY/hq2.jpg"
-    },
-    {
-      "id": "iSAsRw-fp-o",
-      "title": "Japanese Baseball Player are the Best in the World. It's Not Even Close. #baseball #mlb #MLBCreator",
-      "url": "https://www.youtube.com/shorts/iSAsRw-fp-o",
-      "thumbnail": "https://i.ytimg.com/vi/iSAsRw-fp-o/hq2.jpg"
     }
   ]
 }
