@@ -1,8 +1,14 @@
 {
   "channelId": "UCNdzT3Xk9gRy613TC5wP6Kw",
   "channelUrl": "https://www.youtube.com/@jacobtalks-baseball",
-  "updatedAt": "2026-12-31T22:55:25.922Z",
+  "updatedAt": "2027-01-01T04:27:39.520Z",
   "shorts": [
+    {
+      "id": "5a5331IAU8Y",
+      "title": "Mariano Rivera is the Greatest Closer in MLB History #marianorivera #MLB #baseball",
+      "url": "https://www.youtube.com/shorts/5a5331IAU8Y",
+      "thumbnail": "https://i.ytimg.com/vi/5a5331IAU8Y/hq2.jpg"
+    },
     {
       "id": "-dAc16eHNZo",
       "title": "Ichiro Had 262 Hits in One MLB Season? He's the Greatest Hitter Ever.  #ichirosuzuki #mlbhistory",
@@ -140,12 +146,6 @@
       "title": "Ranking the National League East Logos of the MLB by Tier #MLB #baseball #mlbbshorts",
       "url": "https://www.youtube.com/shorts/XJvf9XYhnKI",
       "thumbnail": "https://i.ytimg.com/vi/XJvf9XYhnKI/hq2.jpg"
-    },
-    {
-      "id": "kSBYcnICh58",
-      "title": "The MLB and Its Owners Want Team Parity and a Level Playing Field #mlb #baseball #mlblockout",
-      "url": "https://www.youtube.com/shorts/kSBYcnICh58",
-      "thumbnail": "https://i.ytimg.com/vi/kSBYcnICh58/hq2.jpg"
     }
   ]
 }
